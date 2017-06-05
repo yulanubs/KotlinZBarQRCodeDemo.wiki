@@ -1,5 +1,5 @@
 Welcome to the KotlinZBarQRCodeDemo wiki!
-### ** Kotlin 二维码扫描（Zbar）Demo**
+### ** Kotlin Android二维码扫描（Zbar）Demo**
 
 
 
